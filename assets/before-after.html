@@ -5,8 +5,9 @@ Source for assets/before-after.png. After editing, regenerate with:
   npx playwright screenshot --viewport-size=1280,470 \
     assets/before-after.html assets/before-after.png
 
-Needs network on regeneration: the type pairing loads from Google Fonts.
-Palette is two neutrals plus a single accent, shared with assets/speed.html.
+Needs network on regeneration: Bodoni Moda loads from Google Fonts.
+Colours and type follow the Kleio brand (kleio-website DESIGN.md).
+Palette is warm neutrals plus the Kleio red, shared with assets/speed.html.
 Icons are drawn inline in the Lucide style (ISC), not an emoji font, so the
 render does not depend on which emoji set the machine happens to ship.
 -->
@@ -15,17 +16,25 @@ render does not depend on which emoji set the machine happens to ship.
 <meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    /* Two neutrals carrying a trace of the accent hue, plus one accent. */
-    --surface:      #080c0e;
-    --surface-up:   #0e1417;
-    --line:         #1d272c;
-    --ink:          #f2f7f8;
-    --ink-muted:    #93a3aa;
-    --ink-faint:    #758990;
-    --accent:       #22d3ee;
+    /* Kleio tokens, verbatim from kleio-website/src/styles/tokens.css:
+       bright red for text and icons, crimson for fills, warm near-black. */
+    --surface:      #0c090a;
+    --surface-up:   #161213;
+    --line:         #2a2425;
+    --ink:          #f6f1f1;
+    --ink-soft:     #d3c9ca;
+    --ink-muted:    #a69c9d;
+    --ink-faint:    #8f8586;
+    --accent:       #ff5c69;
+    --crimson:      #c8283a;
+    --glow:         #b3202f;
+    --kleio-red:    #8b1521;
+    --display: "Bodoni Moda", Didot, "Bodoni 72", "Bodoni MT", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
     /* One vertical step, referenced everywhere rather than retyped. */
     --step: 22px;
@@ -40,7 +49,7 @@ render does not depend on which emoji set the machine happens to ship.
     height: 470px;
     background: var(--surface);
     color: var(--ink);
-    font-family: Inter, sans-serif;
+    font-family: var(--sans);
     -webkit-font-smoothing: antialiased;
     display: flex;
     align-items: center;
@@ -84,7 +93,7 @@ render does not depend on which emoji set the machine happens to ship.
     background: var(--surface-up);
   }
   /* The winning side is marked once, by the accent rule, not by five tells. */
-  .panel.after { border-top-color: var(--accent); }
+  .panel.after { border-top-color: var(--crimson); }
 
   .eyebrow {
     display: flex;
@@ -101,9 +110,10 @@ render does not depend on which emoji set the machine happens to ship.
   .panel.after .eyebrow { color: var(--accent); }
 
   .headline {
-    font-size: 27px;
-    font-weight: 700;
-    letter-spacing: -.021em;
+    font-family: var(--display);
+    font-size: 31px;
+    font-weight: 500;
+    letter-spacing: 0;
     line-height: 1.2;
     color: var(--ink-muted);
     margin-bottom: var(--step);
@@ -116,7 +126,7 @@ render does not depend on which emoji set the machine happens to ship.
     display: flex;
     align-items: center;
     gap: 12px;
-    font-family: "JetBrains Mono", monospace;
+    font-family: var(--mono);
     font-size: 14px;
     line-height: 1.3;
     color: var(--ink-muted);

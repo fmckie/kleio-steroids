@@ -16,6 +16,12 @@ Modifications (28 November 2026, by Kleio):
   - Pointed the installers, the self-updater (src/upgrade.rs) and the
     crate metadata at https://github.com/fmckie/kleio-steroids.
   - Changed the HTTP user agent to kleio-steroids-corpus.
+  - Restyled the README images (assets/*.html, *.png) in the Kleio
+    brand colours and type, and added the Kleio mark.
 
 "Agent Steroids" and "Ken Kai" are used here only to credit the
 original work. This fork is not endorsed by or affiliated with Ken Kai.
+
+The Kleio name and the Kleio mark (assets/kleio-mark.png) identify
+this fork. Under section 7(e) of the AGPL, no right to use them as
+trademarks is granted.
