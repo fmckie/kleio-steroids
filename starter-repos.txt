@@ -1,4 +1,4 @@
-# Agent Steroids starter corpus
+# Kleio Steroids starter corpus
 #
 # Around 500 widely used, actively maintained open source repositories,
 # grouped by what they are good for. Every entry was verified against the

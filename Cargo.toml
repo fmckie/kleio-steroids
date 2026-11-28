@@ -6,8 +6,8 @@ edition = "2024"
 # 1.88 is the real floor whatever our own syntax requires.
 rust-version = "1.88"
 license = "AGPL-3.0-or-later"
-description = "A local corpus of open-source code, searchable by you or your coding agent"
-repository = "https://github.com/KenKaiii/agent-steroids"
+description = "Kleio Steroids: a local corpus of open-source code, searchable by you or your coding agent"
+repository = "https://github.com/fmckie/kleio-steroids"
 
 [dependencies]
 anyhow = "1.0.104"

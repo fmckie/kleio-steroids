@@ -1,7 +1,7 @@
-# 💉 Agent Steroids
+# 💉 Kleio Steroids
 
 <p align="center">
-  <img src="assets/agent-steroids.png" alt="Agent Steroids">
+  <img src="assets/agent-steroids.png" alt="Kleio Steroids">
 </p>
 
 <p align="center">
@@ -9,22 +9,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KenKaiii/agent-steroids"><img src="https://img.shields.io/github/stars/KenKaiii/agent-steroids?style=for-the-badge&label=Stars&color=yellow" alt="Star Agent Steroids on GitHub"></a>
   <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Built%20with-Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Built with Rust"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=for-the-badge" alt="AGPL-3.0 License"></a>
-  <a href="https://youtube.com/@kenkaidoesai"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.skool.com/kenkai"><img src="https://img.shields.io/badge/Skool-Raid%2B-7C3AED?style=for-the-badge" alt="Raid+ on Skool"></a>
-  <a href="https://www.kenkais.com"><img src="https://img.shields.io/badge/Website-kenkais.com-7C3AED?style=for-the-badge" alt="kenkais.com"></a>
 </p>
 
 <p align="center">
   macOS · Linux · Windows · <a href="#-get-it">one command</a> · no server, no API key, no monthly fee
 </p>
 
-> [!TIP]
-> **Want the step-by-step guide?**
-> - **Raid+:** land your first paying client in 90 days or your money back, plus private tools you won't find anywhere else: [skool.com/kenkai](https://www.skool.com/kenkai)
-> - **Want it built for you?** [work.kenkais.com](https://work.kenkais.com/)
+> [!NOTE]
+> Kleio Steroids is a modified version of [Agent Steroids](https://github.com/KenKaiii/agent-steroids) by Ken Kai, distributed under the GNU AGPL v3.0 or later. See [NOTICE](NOTICE) for what changed.
 
 ---
 
@@ -39,7 +33,7 @@ The libraries kept shipping. New APIs, breaking changes, better ways of doing it
 Real projects, downloaded to your machine. Your agent **reads them before it writes.**
 
 <p align="center">
-  <img src="assets/before-after.png" alt="Without Agent Steroids your agent writes from year-old training data. With it, your agent reads four real implementations from repos on your own disk first.">
+  <img src="assets/before-after.png" alt="Without Kleio Steroids your agent writes from year-old training data. With it, your agent reads four real implementations from repos on your own disk first.">
 </p>
 
 | | Before | After |
@@ -54,7 +48,7 @@ Real projects, downloaded to your machine. Your agent **reads them before it wri
   <img src="assets/speed.png" alt="Thirty searches take 0.3 seconds locally, versus one to twenty minutes through a hosted code search API, if you dodge the rate limit.">
 </p>
 
-| | 💉 Agent Steroids | ☁️ Hosted code search |
+| | 💉 Kleio Steroids | ☁️ Hosted code search |
 |---|---|---|
 | One search | **0.009s** | 2s to 40s |
 | Rate limit | **none** | hit within minutes |
@@ -80,25 +74,25 @@ Fine for looking something up once. Useless when your agent wants 30 examples be
 One line, no Rust needed. macOS / Linux:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/KenKaiii/agent-steroids/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/fmckie/kleio-steroids/main/install.sh | sh
 ```
 
 Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/KenKaiii/agent-steroids/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/fmckie/kleio-steroids/main/install.ps1 | iex
 ```
 
-The script downloads the release for your machine, checks it against the release's `SHA256SUMS`, and puts it on your PATH. Read it first if you like; it is short. Have [Rust](https://rustup.rs)? `cargo install --git https://github.com/KenKaiii/agent-steroids` works too.
+The script downloads the release for your machine, checks it against the release's `SHA256SUMS`, and puts it on your PATH. Read it first if you like; it is short. Have [Rust](https://rustup.rs)? `cargo install --git https://github.com/fmckie/kleio-steroids` works too.
 
 Done. You now have a `steroids` command. It updates itself: `steroids update` also installs the latest release, and other commands mention one once a day. `steroids config auto_upgrade false` to opt out.
 
 ## 🤖 Then let your agent do the rest
 
-Don't set this up yourself. Paste this into [GG Coder](https://github.com/KenKaiii/gg-framework), Claude Code, Cursor, Codex, whatever you run:
+Don't set this up yourself. Paste this into Kleio, Claude Code, Cursor, Codex, whatever you run:
 
 ```
-Install Agent Steroids for me: https://github.com/KenKaiii/agent-steroids
+Install Kleio Steroids for me: https://github.com/fmckie/kleio-steroids
 
 Then look at what I am building and curate a corpus for it:
   - Use `steroids discover` to find well starred, actively maintained repos
@@ -166,7 +160,7 @@ That's it. No plugin, no server. Without a built-in tool, your agent calls it th
 ## 📦 Or grab 500 repos in one go
 
 ```bash
-curl -O https://raw.githubusercontent.com/KenKaiii/agent-steroids/main/starter-repos.txt
+curl -O https://raw.githubusercontent.com/fmckie/kleio-steroids/main/starter-repos.txt
 steroids add --from-file starter-repos.txt
 ```
 
@@ -244,8 +238,8 @@ Settings live inside the library itself, so they travel with it.
 Rust 1.88 or newer. No other dependencies, no runtime, no daemon.
 
 ```bash
-git clone https://github.com/KenKaiii/agent-steroids.git
-cd agent-steroids
+git clone https://github.com/fmckie/kleio-steroids.git
+cd kleio-steroids
 cargo install --path .
 ```
 
@@ -284,13 +278,11 @@ src/tui/        the interactive browser
 
 ---
 
-## 👥 Come hang out
+## 📜 Credits and license
 
-- [YouTube @kenkaidoesai](https://youtube.com/@kenkaidoesai), tutorials and demos
-- [Raid+](https://www.skool.com/kenkai): first paying client in 90 days or your money back, plus private tools
-- [work.kenkais.com](https://work.kenkais.com/): want it built for you?
+Kleio Steroids is a fork of [Agent Steroids](https://github.com/KenKaiii/agent-steroids), created by Ken Kai. The engine, design and most of the code are his work; this fork rebrands it for Kleio. See [NOTICE](NOTICE).
 
-AGPL-3.0 licensed. Use it, change it, ship it. If you run a modified version as a service, share your changes under the same license.
+Licensed under the GNU Affero General Public License v3.0 or later, like the original. See [LICENSE](LICENSE). If you distribute it, or run a modified version that people use over a network, you must offer them the source under the same license.
 
 ---
 
@@ -299,5 +291,5 @@ AGPL-3.0 licensed. Use it, change it, ship it. If you run a modified version as 
 </p>
 
 <p align="center">
-  <code>curl -fsSL https://raw.githubusercontent.com/KenKaiii/agent-steroids/main/install.sh | sh</code>
+  <code>curl -fsSL https://raw.githubusercontent.com/fmckie/kleio-steroids/main/install.sh | sh</code>
 </p>

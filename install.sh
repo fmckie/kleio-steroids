@@ -1,7 +1,7 @@
 #!/bin/sh
-# Agent Steroids installer.
+# Kleio Steroids installer.
 #
-#   curl -fsSL https://raw.githubusercontent.com/KenKaiii/agent-steroids/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/fmckie/kleio-steroids/main/install.sh | sh
 #
 # Downloads the release binary for this machine, checks it against the
 # SHA256SUMS published with the release, and puts it on your PATH. No Rust
@@ -15,7 +15,7 @@
 
 set -eu
 
-REPO="KenKaiii/agent-steroids"
+REPO="fmckie/kleio-steroids"
 API="https://api.github.com/repos/${REPO}/releases"
 DL="https://github.com/${REPO}/releases/download"
 BIN="steroids"
@@ -128,7 +128,7 @@ on_path() {
 
 # --- main --------------------------------------------------------------------
 
-say "Agent Steroids installer"
+say "Kleio Steroids installer"
 have tar || die "tar is required"
 TMP="$(mktemp -d 2>/dev/null || mktemp -d -t steroids)" || die "could not create a temporary directory"
 

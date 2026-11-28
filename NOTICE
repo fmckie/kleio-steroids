@@ -1,0 +1,21 @@
+Kleio Steroids
+==============
+
+This program is a modified version of Agent Steroids by Ken Kai,
+https://github.com/KenKaiii/agent-steroids, forked from upstream
+commit efeebc7 (version 0.8.1).
+
+Both the original and this modified version are licensed under the
+GNU Affero General Public License, version 3 or (at your option) any
+later version. The full text is in LICENSE.
+
+Modifications (28 November 2026, by Kleio):
+  - Rebranded from "Agent Steroids" to "Kleio Steroids" in the README,
+    installers, starter corpus and image sources.
+  - Removed the original author's promotional links from the README.
+  - Pointed the installers, the self-updater (src/upgrade.rs) and the
+    crate metadata at https://github.com/fmckie/kleio-steroids.
+  - Changed the HTTP user agent to kleio-steroids-corpus.
+
+"Agent Steroids" and "Ken Kai" are used here only to credit the
+original work. This fork is not endorsed by or affiliated with Ken Kai.

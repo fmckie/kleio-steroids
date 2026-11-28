@@ -13,7 +13,7 @@ use flate2::read::GzDecoder;
 use crate::filters::{has_hidden_characters, language_of, looks_binary, should_index};
 use crate::store::Store;
 
-const USER_AGENT: &str = concat!("agent-steroids-corpus/", env!("CARGO_PKG_VERSION"));
+const USER_AGENT: &str = concat!("kleio-steroids-corpus/", env!("CARGO_PKG_VERSION"));
 /// A source tarball larger than this is not a code sample, it is a data dump.
 const MAX_TARBALL_BYTES: u64 = 512 * 1024 * 1024;
 /// What one repository may hold in memory between download and commit. The

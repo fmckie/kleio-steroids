@@ -1,6 +1,6 @@
-# Agent Steroids installer for Windows.
+# Kleio Steroids installer for Windows.
 #
-#   irm https://raw.githubusercontent.com/KenKaiii/agent-steroids/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/fmckie/kleio-steroids/main/install.ps1 | iex
 #
 # Downloads the release binary, checks it against the SHA256SUMS published
 # with the release, and puts it on your user PATH. No Rust toolchain needed.
@@ -15,7 +15,7 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$Repo = 'KenKaiii/agent-steroids'
+$Repo = 'fmckie/kleio-steroids'
 $Bin = 'steroids.exe'
 
 function Step($label, $value) { Write-Host ("  {0,-12} {1}" -f $label, $value) }
@@ -26,7 +26,7 @@ function Fail($message, $hint) {
     exit 1
 }
 
-Write-Host "Agent Steroids installer"
+Write-Host "Kleio Steroids installer"
 
 # Only x86_64 is released for Windows; ARM runs it through emulation.
 $Target = 'x86_64-pc-windows-msvc'

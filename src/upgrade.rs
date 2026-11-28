@@ -21,7 +21,7 @@ use crate::fetch;
 
 /// Hardcoded on purpose: a configurable source would let a corpus or an
 /// environment variable point the updater at somebody else's binaries.
-const RELEASES_URL: &str = "https://api.github.com/repos/KenKaiii/agent-steroids/releases/latest";
+const RELEASES_URL: &str = "https://api.github.com/repos/fmckie/kleio-steroids/releases/latest";
 const CURRENT: &str = env!("CARGO_PKG_VERSION");
 /// Release binaries are ~10 MB; anything near this is not one of ours.
 const MAX_ASSET_BYTES: u64 = 100 << 20;
@@ -77,7 +77,7 @@ pub fn upgrade(root: &Path, check_only: bool) -> Result<Outcome> {
     let Some(target) = target() else {
         return Ok(Outcome::Skipped(
             "no prebuilt binary for this platform; cargo install --git \
-             https://github.com/KenKaiii/agent-steroids"
+             https://github.com/fmckie/kleio-steroids"
                 .into(),
         ));
     };
